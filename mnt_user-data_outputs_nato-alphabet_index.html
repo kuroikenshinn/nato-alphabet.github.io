@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#060606">
+<title>NATO Fonetik Alfabe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header class="top">
+    <h1>NATO ALFABE</h1>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button type="button" role="tab" id="tabConv" aria-selected="true">Çevirici</button>
+    <button type="button" role="tab" id="tabRef" aria-selected="false">Tablo</button>
+    <button type="button" role="tab" id="tabQuiz" aria-selected="false">Test</button>
+  </nav>
+
+  <section id="viewConv">
+    <div class="panel">
+      <label for="text">Metin</label>
+      <textarea id="text" rows="3" placeholder="Çağrı kodu, plaka, isim..." spellcheck="false"></textarea>
+      <label for="nato">Fonetik</label>
+      <textarea id="nato" rows="5" placeholder="Alfa Bravo Charlie" spellcheck="false"></textarea>
+      <div class="row">
+        <button type="button" id="speak" class="main">Seslendir</button>
+        <button type="button" id="stop">Durdur</button>
+        <button type="button" id="copy">Kopyala</button>
+        <button type="button" id="clear">Temizle</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="viewRef" hidden>
+    <div class="panel">
+      <h2>Harfler ve rakamlar</h2>
+      <div id="table" class="table wide"></div>
+    </div>
+    <div class="panel">
+      <h2>Telsiz terimleri</h2>
+      <dl id="pro" class="pro"></dl>
+    </div>
+  </section>
+
+  <section id="viewQuiz" hidden>
+    <div class="panel">
+      <div class="row">
+        <label class="inline">Mod
+          <select id="mode">
+            <option value="l2w">Harf, kod kelimesi</option>
+            <option value="w2l">Kod kelimesi, harf</option>
+            <option value="mix">Karışık</option>
+          </select>
+        </label>
+        <label class="inline"><input type="checkbox" id="digits"> Rakamlar dahil</label>
+      </div>
+      <div class="score" id="score"></div>
+      <div class="big" id="q"></div>
+      <div class="opts" id="opts"></div>
+      <div class="row">
+        <button type="button" id="say">Seslendir</button>
+        <button type="button" id="next">Sıradaki</button>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
