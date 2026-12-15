@@ -6,7 +6,7 @@ Built with plain HTML, CSS and JavaScript. No frameworks, no installs, no depend
 
 ## Features
 
-- **Live two-way converter.** Type text and get the phonetic spelling instantly, or type code words and decode them back to text.
+- **Live two way converter.** Type text and get the phonetic spelling instantly, or type code words and decode them back to text.
 - **Speech playback** using your browser's built-in voices, with the standard ICAO pronunciations for digits (Wun, Too, Tree, Fower, Fife, Ait, Niner).
 - **Reference table** with all 26 letters and 10 digits, with pronunciation guides. Tap any entry to hear it.
 - **Radio procedure words** such as Roger, Wilco, Over, Out, Say Again, Mayday and Pan-Pan, with short explanations.
